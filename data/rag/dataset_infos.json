@@ -1,0 +1,1 @@
+{"default": {"features": {"title": {"_type": "Value"}, "content": {"_type": "Value"}, "titleUkey": {"_type": "Value"}, "url": {"_type": "Value"}, "uniqueKey": {"_type": "Value"}, "id": {"_type": "Value"}}, "splits": {"validation": {"name": "validation", "dataset_name": "baidu_baike"}, "test": {"name": "test", "dataset_name": "baidu_baike"}}}}

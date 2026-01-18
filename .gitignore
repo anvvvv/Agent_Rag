@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.claude/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Data files (large files that shouldn't be in git)
+data/rag/*.parquet
+data/rag/split_docs.json
+data/rag/vectordb/
+data/faiss_rag/
+*.faiss
+*.pkl
+
+# Model files (large files)
+data/gte-small-zh/
+*.bin
+*.safetensors
+model/
+
+# Temporary files
+tmp/
+*.log
+*.tmp
+
+# Cache
+.cache/
+*.cache
