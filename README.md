@@ -238,9 +238,6 @@ A: 可以，修改 `deepseek_agent.py` 中的模型初始化部分即可。
 - **LLM**: DeepSeek Chat
 - **框架**: LangChain, Smolagents
 
-## License
-
-MIT
 
 ## 联系方式
 
